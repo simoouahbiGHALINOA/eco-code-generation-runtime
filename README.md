@@ -1,5 +1,7 @@
-# Angie Jones
+# ECO-SYS Code Generation Runtime
 
-![ Angie Jones ](https://github.com/angiejones.png?size=200)
+**Domain:** AI-assisted engineering
 
-GitHub profile: https://github.com/angiejones
+**Project concept:** Explore developer-facing AI workflows, model integration boundaries, evaluation, and human review.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
