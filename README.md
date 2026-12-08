@@ -1,2 +1,5 @@
-# Stars-angiejones
-GitHub Stars profile: Angie Jones (@angiejones)
+# Angie Jones
+
+![ Angie Jones ](https://github.com/angiejones.png?size=200)
+
+GitHub profile: https://github.com/angiejones
